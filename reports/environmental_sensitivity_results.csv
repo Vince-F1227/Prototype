@@ -1,0 +1,15 @@
+Feature,Direction,Changed Predictions,Total Records,Percentage Changed
+N,increase,8,440,1.82
+N,decrease,3,440,0.68
+P,increase,2,440,0.45
+P,decrease,5,440,1.14
+K,increase,2,440,0.45
+K,decrease,1,440,0.23
+temperature,increase,2,440,0.45
+temperature,decrease,3,440,0.68
+humidity,increase,10,440,2.27
+humidity,decrease,15,440,3.41
+ph,increase,0,440,0.0
+ph,decrease,6,440,1.36
+rainfall,increase,24,440,5.45
+rainfall,decrease,21,440,4.77

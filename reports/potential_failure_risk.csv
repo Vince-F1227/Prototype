@@ -1,0 +1,23 @@
+Crop,Average Sensitivity Score (%),Maximum Sensitivity (%),Affected Scenarios,Total Scenarios,Risk Category
+blackgram,15.6,100.0,20,56,High
+lentil,11.7,100.0,21,56,Moderate
+jute,7.99,71.43,19,56,Moderate
+maize,5.95,71.43,13,56,Moderate
+cotton,5.71,100.0,5,56,Moderate
+pomegranate,5.45,100.0,7,56,Moderate
+rice,3.76,73.68,19,56,Low
+kidneybeans,3.3,100.0,3,56,Low
+mothbeans,3.21,60.0,12,56,Low
+orange,2.86,80.0,5,56,Low
+mungbean,2.5,75.0,4,56,Low
+apple,1.88,60.0,2,56,Low
+pigeonpeas,1.43,30.0,9,56,Low
+mango,1.25,20.0,7,56,Low
+papaya,0.89,20.0,5,56,Low
+banana,0.89,30.0,4,56,Low
+chickpea,0.71,40.0,1,56,Low
+coconut,0.62,15.0,5,56,Low
+grapes,0.45,10.0,3,56,Low
+watermelon,0.18,5.0,2,56,Low
+coffee,0.09,5.0,1,56,Low
+muskmelon,0.0,0.0,0,56,Low
